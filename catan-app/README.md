@@ -13,6 +13,9 @@
 
 ## How To Run Locally
 ```bash
+# 0. Move into catan-app directory
+cd catan-app
+
 # 1. Install dependencies
 npm install
 
